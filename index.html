@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>pixelgtwo</title>
+    <link rel="icon" type="image/jpg" href="logo.jpeg">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@500;700&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome untuk Ikon -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <!-- Library Canvas Confetti untuk Animasi Keren -->
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+    
+    <!-- File CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="ketupat-bg">
+
+    <header>
+        <div class="container">
+            <a href="#" class="logo">
+                <!-- Logo Kelas pixelg2 -->
+                <img src= "logo.jpeg" alt="Logo pixelg2" class="header-logo">
+                pixelg two
+            </a>
+            <span class="class-info">XI PPLG 2</span>
+        </div>
+    </header>
+
+    <main>
+        <section id="hero">
+            <div class="hero-overlay"></div>
+            <div class="hero-content animate-on-scroll">
+                <h1>Marhaban Ya Ramadhan</h1>
+                <p class="subheading">Dari Kami, Keluarga Besar <strong>PIXELG TWO</strong></p>
+                <p>semoga bulan suci ini membawa keberkahan, kedamaian, dan menjadi "codebase" terbaik untuk kehidupan kita semua.</p>
+                <div class="hero-buttons">
+                    <a href="#greeting" class="cta-button">Lihat Ucapan</a>
+                    <button id="celebrateBtn" class="cta-button secondary"><i class="fas fa-star"></i> Rayakan!</button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </section>
+
+        <section id="greeting" class="container content-section animate-on-scroll">
+            <h2>Selamat Menjalankan Ibadah Puasa</h2>
+            <p>Kami keluarga besar pixelg2, mengucapkan selamat menunaikan ibadah puasa 1447 H. Mari kita manfaatkan momen ini untuk mengupgrade iman, "debug" diri dari kesalahan, dan memperbanyak amal kebaikan.</p>
+        </section>
+
+        <section id="countdown" class="content-section animate-on-scroll">
+            <div class="container">
+                <h2>Hitung Mundur Menuju Waktu Berbuka</h2>
+                <p><em>(Waktu disesuaikan untuk wilayah Sumedang)</em></p>
+                <div id="timer">
+                    <div><span id="hours">00</span><p>Jam</p></div>
+                    <div><span id="minutes">00</span><p>Menit</p></div>
+                    <div><span id="seconds">00</span><p>Detik</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="spirit" class="container content-section animate-on-scroll">
+            <h2>Semangat Ramadhan <span style="color: var(--accent-gold);">pixelg2</span></h2>
+            <div class="spirit-grid">
+                <div class="spirit-card animate-on-scroll">
+                    <i class="fas fa-code"></i>
+                    <h3>Upgrade Iman</h3>
+                    <p>Puasa adalah "sistem update" terbesar untuk meningkatkan ketakwaan.</p>
+                </div>
+                <div class="spirit-card animate-on-scroll">
+                    <i class="fas fa-book-open"></i>
+                    <h3>Code & Qur'an</h3>
+                    <p>Membaca Al-Qur'an adalah membaca "source code" kehidupan.</p>
+                </div>
+                <div class="spirit-card animate-on-scroll">
+                    <i class="fas fa-bug"></i>
+                    <h3>Debug Diri</h3>
+                    <p>Menahan hawa nafsu adalah proses "debugging" dari dosa.</p>
+                </div>
+                <div class="spirit-card animate-on-scroll">
+                    <i class="fas fa-users"></i>
+                    <h3>Open Source Kebaikan</h3>
+                    <p>Sedekah adalah kontribusi kita pada "proyek" kemanusiaan.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 <strong>@pixelg.two</strong> | XI PPLG 2. Dirancang dengan <i class="fas fa-heart"></i> untuk Ramadhan.</p>
+        </div>
+    </footer>
+
+    <!-- File JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
